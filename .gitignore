@@ -1,0 +1,7 @@
+.env
+data/
+outputs/
+outputs_demo/
+*.db
+__pycache__/
+.venv/
